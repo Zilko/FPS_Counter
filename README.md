@@ -10,3 +10,5 @@ Geometry dash mod that lets you add a fully <cl>customizable FPS Counter</c>.
 * Color
 * Position
 * Etc
+pls support me my name is in gd
+Alexcjoel5
